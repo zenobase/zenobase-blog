@@ -1,3 +1,4 @@
 allowBuilds:
   core-js: false
   hexo-util: false
+minimumReleaseAge: 2880
