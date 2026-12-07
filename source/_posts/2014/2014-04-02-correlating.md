@@ -12,7 +12,7 @@ To correlate data, **use a “scatter plot” widget**. Click the plus icon next
 
 ![](n3e4iyonUJ1rqupev.png)
 
-To configure a scatter plot, **choose two fields** to correlate, how the values of each field should be aggregated (average, sum, min or max), and at what interval (hour, day, month etc).
+To configure a scatter plot, **choose two fields** to correlate, how the values of each field should be aggregated (average, sum, min or max), and at what interval (hour, day, month etc.).
 
 ![](n3e4xjGkbv1rqupev.png)
 
