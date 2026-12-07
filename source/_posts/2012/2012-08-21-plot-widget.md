@@ -8,4 +8,4 @@ alias: post/29881899474/index.html
 
 ![](m93b8iiSYi1rxsws5o1_640.png)
 
-New widget for plotting continuous values. To use it, open your dashboard and click _Edit Dashboard_. Click _Add Widget_ in one of the areas, and choose _Plot_. Then open the widget’s _Settings_ and choose the field you want to plot (along with a unit etc).
+New widget for plotting continuous values. To use it, open your dashboard and click _Edit Dashboard_. Click _Add Widget_ in one of the areas, and choose _Plot_. Then open the widget’s _Settings_ and choose the field you want to plot (along with a unit etc.).
