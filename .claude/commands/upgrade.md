@@ -34,5 +34,3 @@ committing.
 - **Node.js / pnpm** — keep in step with zenobase-web: `.nvmrc`, and the
   `engines` and `packageManager` fields in `package.json` (copy the latter,
   including its hash, from zenobase-web when the versions match).
-  Stay on pnpm 11.x (npm dist-tag `latest-11`, not `latest`): a deliberate hold
-  until pnpm 12 matures, not an incompatibility.
